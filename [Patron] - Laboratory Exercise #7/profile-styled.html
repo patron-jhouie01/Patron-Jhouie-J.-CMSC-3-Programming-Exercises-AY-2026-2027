@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhouie Patron - Personal Profile</title>
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- INTERNAL CSS -->
+    <style>
+        /* ELEMENT SELECTOR */
+        hr {
+            border: 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.55);
+            margin: 22px 50px;
+        }
+
+        /* ELEMENT SELECTOR */
+        mark {
+            background-color: #bcd4ff;
+            color: var(--blue-dark);
+            padding: 2px 6px;
+            border-radius: 6px;
+        }
+
+        /* ELEMENT SELECTOR */
+        small {
+            color: var(--blue-dark);
+            font-size: 14px;
+        }
+        
+        input:required { outline: 2px solid #ffb04d; }
+        input:valid    { accent-color: #1b8a4b;  border-color: #1b8a4b; }
+        input:invalid  { accent-color: #d64545; border-color: #d64545; }
+        input:checked  { accent-color: var#1b8a4b; }
+
+    </style>
+</head>
+
+<!---Input more of your personal information here---->
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div id="profile-card">
+
+        <!-- Navigation -->
+        <nav class="site-nav">
+            <a class="nav-brand" href="#top"><span class="brand-initials">JP</span> Jhouie Patron</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#hobbies">Hobbies</a>
+                <a href="#learn">Learning</a>
+                <a href="#journey">Journey</a>
+                <a href="#projects">Projects</a>
+                <a href="#facts">Fun Facts</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <a class="nav-email" href="mailto:patronjhouie@gmail.com">Email me</a>
+        </nav>
+
+        <header class="hero" id="top">
+
+            <span class="hero-label">First-year Computer Science &middot; UP Mindanao</span>
+            <h1>PERSONAL PROFILE</h1>
+            <br>
+            <!-- INLINE CSS -->
+            <h2 style="margin: 0 30px;">Jhouie Patron</h2>
+
+            <p class="hero-intro">Curious about web and game development, and always learning something new.</p>
+        </header>
+
+        <main id="main">
+
+        <section class="section" id="about">
+            <p>I am a first-year Computer Science student studying at the University of the Philippines Mindanao.</p>
+            <p>My interests include mathematics, web development, and game development.</p>
+            <p>My hobbies would be reading books, sketching, playing video games, and listening to music.</p>
+        </section>
+
+        <hr>
+
+        <section class="section" id="strengths">
+            <strong>What I bring</strong>
+            <h2>Strengths I'm building on.</h2>
+            <p class="section-subtitle">A few habits that carry over from my hobbies into my schoolwork.</p>
+            <div class="strengths-list">
+                <article class="strength">
+                    <h3>Logic Fascination</h3>
+                    <p>I enjoy breaking a problem into small, logical steps until it makes sense.</p>
+                </article>
+                <article class="strength">
+                    <h3>Keen Eye</h3>
+                    <p>Observing helps me think about layout, spacing, and how a page should feel.</p>
+                </article>
+                <article class="strength">
+                    <h3>Player Perspective</h3>
+                    <p>Years of mobile gaming shaped how I think about interfaces and feedback.</p>
+                </article>
+                <article class="strength">
+                    <h3>Practice Makes It Perfect</h3>
+                    <p>Solving a Rubik's Cube under a minute taught me that small refinements add up.</p>
+                </article>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="section" id="hobbies">
+            <strong>Jhouie enjoys doing:</strong>
+
+            <p>1. Reading books (<i>especially sci-fi and historical fantasy genres</i>)</p>
+            <p>2. Sketching</p>
+            <p>3. Playing mobile games</p>
+            <p>4. Listening to music (<em>especially RnB and KPOP</em>)</p>
+            <p>5. Sleeping</p>
+        </section>
+
+        <hr>
+
+        <section class="section" id="learn">
+            <strong>That Jhouie wants to learn:</strong>
+            <p>I personally want to learn more about web development in its UI/UX aspects. Game development also has always been something I wanted to get myself into since I started playing online mobile games.</p>
+        </section>
+
+        <hr>
+
+        <!-- LEARNING JOURNEY -->
+        <section class="section" id="journey">
+            <strong>My learning path</strong>
+            <h2>Five steps, one at a time.</h2>
+            <p class="section-subtitle">Where I started, where I am now, and where I'm headed.</p>
+            <ol class="learning-path">
+                <li>
+                    <h3>HTML basics</h3>
+                    <p>Headings, lists, links, and forms: the structure of a page.</p>
+                    <span class="step-result">Result: my first working webpage</span>
+                </li>
+                <li>
+                    <h3>CSS styling</h3>
+                    <p>Colors, fonts, spacing, and the box model.</p>
+                    <span class="step-result">Result: a styled personal profile</span>
+                </li>
+                <li class="current-step">
+                    <h3>CSS selectors</h3>
+                    <p>Pseudo-classes, pseudo-elements, and attribute selectors for smarter styling.</p>
+                    <span class="step-result">Result: pages that react to the visitor</span>
+                </li>
+                <li>
+                    <h3>JavaScript</h3>
+                    <p>Making a page respond to clicks, input, and changes.</p>
+                    <span class="step-result">Next up: interactive features</span>
+                </li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section class="section" id="projects">
+            <strong>Selected work</strong>
+            <h2>Things I've made so far.</h2>
+            <p class="section-subtitle">Class exercises and personal builds.</p>
+
+            <div class="project-filter">
+                <span>Show:</span>
+                <input type="radio" name="filter" id="filter-all" checked><label for="filter-all">All</label>
+                <input type="radio" name="filter" id="filter-layout"><label for="filter-layout">Layout</label>
+                <input type="radio" name="filter" id="filter-forms"><label for="filter-forms">Forms</label>
+
+                <div class="project-list">
+                    <article class="project" data-type="layout">
+                        <div class="project-preview" data-label="Profile"></div>
+                        <h3><a href="#top">Personal Profile</a></h3>
+                        <p>This page, built with HTML and CSS only for CMSC 3.</p>
+                        <ul class="tags"><li>HTML</li><li>CSS</li><li>Selectors</li></ul>
+                    </article>
+
+                    <article class="project" data-type="forms">
+                        <div class="project-preview" data-label="PBB Vote"></div>
+                        <h3><a href="pbb.html">PBB Voting Page</a></h3>
+                        <p>A practice voting form to explore pseudo-classes and attribute selectors.</p>
+                        <ul class="tags"><li>Forms</li><li>Pseudo-classes</li></ul>
+                    </article>
+                </div>
+            </div>
+
+            <p class="profile-download"><a href="jhouie-profile.pdf" download>Download My Profile</a></p>
+        </section>
+
+        <hr>
+
+        <section class="section" id="facts">
+            <strong>Fun facts about Jhouie:</strong>
+            <p>1. I am a fan of <a href="https://www.t1.gg/">T1</a> that competes in League of Legends esports tournaments.</p>
+            <p>2. I have solved a Rubik's Cube in under a minute, and I am currently trying to improve my time.</p>
+            <p>3. I hate <mark>spiders</mark> <small>especially the big ones</small>.</p>
+        </section>
+
+        <hr>
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+            <strong>FAQ</strong>
+            <h2>Interesting questions.</h2>
+            <p class="section-subtitle">What people usually ask me.</p>
+
+            <details open>
+                <summary>What are you studying?</summary>
+                <p>I'm a first-year Computer Science student at the University of the Philippines Mindanao.</p>
+            </details>
+            <details>
+                <summary>What are you working on right now?</summary>
+                <p>I'm learning CSS selectors in CMSC 3 and improving this profile page as I go.</p>
+            </details>
+            <details>
+                <summary>How fast can you solve a Rubik's Cube?</summary>
+                <p>Under a minute so far, and I'm still working on bringing that time down.</p>
+            </details>
+            <details>
+                <summary>What games do you play?</summary>
+                <p>Mostly online mobile games, and I follow League of Legends esports (go T1!).</p>
+            </details>
+        </section>
+
+        </main>
+
+        <!-- Email and Social Media links -->
+        <footer class="footer">
+            <div class="footer-grid">
+                <div>
+                    <span class="footer-name">Jhouie Patron</span>
+                    <p>First-year Computer Science student at UP Mindanao, learning web and game development.</p>
+                    <p><a href="mailto:patronjhouie@gmail.com">patronjhouie@gmail.com</a></p>
+                </div>
+                <div>
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#facts">Fun Facts</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Follow</h3>
+                    <ul>
+                        <li><a href="https://www.facebook.com/jhouie.patron">Facebook</a></li>
+                        <li><a href="https://github.com/patron-jhouie01">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <form class="guestbook">
+                <label for="visitor">Leave your name in my guestbook:</label>
+                <div>
+                    <input type="text" id="visitor" name="visitor" placeholder="Type your name" required>
+                    <button type="submit">Sign</button>
+                </div>
+            </form>
+
+            <p class="copyright">&copy; 2026 Jhouie Patron &middot; UP Mindanao</p>
+        </footer>
+
+    </div>
+</body>
+</html>
